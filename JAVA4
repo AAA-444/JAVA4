@@ -1,0 +1,79 @@
+class Shape { 
+    // Member functions 
+    public void draw() { 
+        System.out.println("Drawing a shape"); 
+    } 
+ 
+    public void erase() { 
+        System.out.println("Erasing a shape"); 
+    } 
+} 
+ 
+// Circle class 
+class Circle extends Shape { 
+    // Override draw method 
+    @Override 
+    public void draw() { 
+        System.out.println("Drawing a circle"); 
+    } 
+ 
+    // Override erase method 
+    @Override 
+    public void erase() { 
+        System.out.println("Erasing a circle"); 
+    } 
+} 
+ 
+// Triangle class 
+class Triangle extends Shape { 
+    // Override draw method 
+    @Override 
+    public void draw() { 
+3rd Sem, B.E [CSE] : OOP with JAVA Lab[ BCS306A] 
+Dept. of CSE, VVIET, Mysuru Page 7 
+ 
+        System.out.println("Drawing a triangle"); 
+    } 
+ 
+    // Override erase method 
+    @Override 
+    public void erase() { 
+        System.out.println("Erasing a triangle"); 
+    } 
+} 
+ 
+// Square class 
+class Square extends Shape { 
+    // Override draw method 
+    @Override 
+    public void draw() { 
+        System.out.println("Drawing a square"); 
+    } 
+ 
+    // Override erase method 
+    @Override 
+    public void erase() { 
+        System.out.println("Erasing a square"); 
+    } 
+} 
+ 
+// Main program 
+public class lab { 
+    public static void main(String[] args) { 
+        // Creating objects of different shapes 
+        Shape circle = new Circle(); 
+        Shape triangle = new Triangle(); 
+        Shape square = new Square(); 
+ 
+        // Demonstrating polymorphism 
+        // Calls to overridden draw and erase methods 
+        circle.draw(); 
+        circle.erase(); 
+ 
+        triangle.draw(); 
+        triangle.erase(); 
+ 
+        square.draw(); 
+        square.erase(); 
+    } 
+}
